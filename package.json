@@ -1,0 +1,21 @@
+{
+  "name": "mi-pd4-kavejumi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "kavejumi.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArminsG/mi-pd4-kavejumi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ArminsG/mi-pd4-kavejumi/issues"
+  },
+  "homepage": "https://github.com/ArminsG/mi-pd4-kavejumi#readme"
+}
