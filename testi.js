@@ -23,12 +23,8 @@ const testi = [
   ["kavetasDarbaDienas(10, 13, 3, [12])", () => k.kavetasDarbaDienas(10, 13, 3, [12]), 1],
   ["kavetasDarbaDienas(10, 13, 3, [12, 12])", () => k.kavetasDarbaDienas(10, 13, 3, [12, 12]), 1],
   ["kavetasDarbaDienas(1, 365)", () => k.kavetasDarbaDienas(1, 365), 312],
-
-
-
-
-
-
+  ["maksaCenti(80, true)", () => k.maksaCenti(80, true), 300],
+  ["maksaCenti(80)", () => k.maksaCenti(80), 500],
 ];
 let ok = 0;
 for (const [nos, f, gaid] of testi) {
