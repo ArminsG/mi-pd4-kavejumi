@@ -23,9 +23,11 @@ function topKavetaji(maksas) {
 }
 
 function formatetEur(centi) {
-  const eiro = Math.floor(centi / 100);
-  const c = String(centi % 100).padStart(2, "0");
-  return `${eiro},${c} €`;
+  const zime = centi < 0 ? "-" : "";
+  const abs = Math.abs(centi);
+  const eiro = Math.floor(abs / 100);
+  const c = String(abs % 100).padStart(2, "0");
+  return `${zime}${eiro},${c} €`;
 }
 
 function kopsavilkums(maksas) {
