@@ -16,6 +16,19 @@ const testi = [
   ["kopsavilkums([])", () => k.kopsavilkums([]), "Nav kavējumu"],
   ["kopsavilkums([45, 120])", () => k.kopsavilkums([45, 120]), "2 kavējumi, kopā 1,65 €"],
   ["formatetEur(-150)", () => k.formatetEur(-150), "-1,50 €"],
+  ["kavetasDarbaDienas(10, 13)", () => k.kavetasDarbaDienas(10, 13), 2],
+  ["kavetasDarbaDienas(10, 10)", () => k.kavetasDarbaDienas(10, 10), 0],
+  ["kavetasDarbaDienas(13, 10)", () => k.kavetasDarbaDienas(13, 10), 0],
+  ["kavetasDarbaDienas(10, 13, 3, [11])", () => k.kavetasDarbaDienas(10, 13, 3, [11]), 2],
+  ["kavetasDarbaDienas(10, 13, 3, [12])", () => k.kavetasDarbaDienas(10, 13, 3, [12]), 1],
+  ["kavetasDarbaDienas(10, 13, 3, [12, 12])", () => k.kavetasDarbaDienas(10, 13, 3, [12, 12]), 1],
+  ["kavetasDarbaDienas(1, 365)", () => k.kavetasDarbaDienas(1, 365), 312],
+
+
+
+
+
+
 ];
 let ok = 0;
 for (const [nos, f, gaid] of testi) {
